@@ -218,6 +218,7 @@ LeetCode daily
 | [0283-move-zeroes](https://github.com/athxrva03/DailyLeetcoding/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0345-reverse-vowels-of-a-string) |
+| [0876-middle-of-the-linked-list](https://github.com/athxrva03/DailyLeetcoding/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0977-squares-of-a-sorted-array) |
 ## Monotonic Stack
 |  |
@@ -263,6 +264,7 @@ LeetCode daily
 | [0061-rotate-list](https://github.com/athxrva03/DailyLeetcoding/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/athxrva03/DailyLeetcoding/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/athxrva03/DailyLeetcoding/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/athxrva03/DailyLeetcoding/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
