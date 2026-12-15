@@ -81,6 +81,7 @@ LeetCode daily
 | [0724-find-pivot-index](https://github.com/athxrva03/DailyLeetcoding/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/athxrva03/DailyLeetcoding/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/athxrva03/DailyLeetcoding/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/athxrva03/DailyLeetcoding/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1267-count-servers-that-communicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/1267-count-servers-that-communicate) |
@@ -172,6 +173,7 @@ LeetCode daily
 | [0217-contains-duplicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/athxrva03/DailyLeetcoding/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0268-missing-number) |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/athxrva03/DailyLeetcoding/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -251,6 +253,7 @@ LeetCode daily
 | [0004-median-of-two-sorted-arrays](https://github.com/athxrva03/DailyLeetcoding/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/athxrva03/DailyLeetcoding/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/athxrva03/DailyLeetcoding/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -360,6 +363,7 @@ LeetCode daily
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Queue
 |  |
@@ -374,4 +378,20 @@ LeetCode daily
 | ------- |
 | [0141-linked-list-cycle](https://github.com/athxrva03/DailyLeetcoding/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/athxrva03/DailyLeetcoding/tree/master/0142-linked-list-cycle-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
