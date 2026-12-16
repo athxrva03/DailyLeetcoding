@@ -123,6 +123,7 @@ LeetCode daily
 | [0009-palindrome-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/athxrva03/DailyLeetcoding/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/athxrva03/DailyLeetcoding/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/athxrva03/DailyLeetcoding/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/athxrva03/DailyLeetcoding/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/athxrva03/DailyLeetcoding/tree/master/0070-climbing-stairs) |
@@ -287,6 +288,7 @@ LeetCode daily
 | ------- |
 | [0053-maximum-subarray](https://github.com/athxrva03/DailyLeetcoding/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/athxrva03/DailyLeetcoding/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/athxrva03/DailyLeetcoding/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/athxrva03/DailyLeetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/athxrva03/DailyLeetcoding/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -404,4 +406,8 @@ LeetCode daily
 | ------- |
 | [0070-climbing-stairs](https://github.com/athxrva03/DailyLeetcoding/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0509-fibonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
