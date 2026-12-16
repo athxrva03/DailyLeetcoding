@@ -1,22 +1,23 @@
 class Solution {
     public double myPow(double x, int n) {
         long exp = n;
+        
         boolean neg = exp < 0 ? true : false;
         exp = Math.abs(exp);
-        double ans = 1.0;
-        while(exp > 0){
-            if((exp & 1) != 0){
-                ans *= x;
-            }
-            exp >>= 1;
-            if(exp > 0){
-                x *= x;
-            }
+
+        double ans = power(x , exp , 1);
+        return neg ? 1.0 / ans : ans;
+        
+    }
+
+    public double power(double x , long n , double ans){
+        if(n == 0){
+            return ans;
         }
 
-        if(neg){
-            ans = 1.0 / ans;
+        if( (n & 1) != 0){
+            ans *= x;
         }
-        return ans;
+        return power(x * x , n / 2 , ans);
     }
 }
