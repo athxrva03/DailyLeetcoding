@@ -125,6 +125,7 @@ LeetCode daily
 | [0050-powx-n](https://github.com/athxrva03/DailyLeetcoding/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/athxrva03/DailyLeetcoding/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/athxrva03/DailyLeetcoding/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/athxrva03/DailyLeetcoding/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/athxrva03/DailyLeetcoding/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0268-missing-number) |
@@ -286,6 +287,7 @@ LeetCode daily
 | ------- |
 | [0053-maximum-subarray](https://github.com/athxrva03/DailyLeetcoding/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/athxrva03/DailyLeetcoding/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/athxrva03/DailyLeetcoding/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/athxrva03/DailyLeetcoding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/athxrva03/DailyLeetcoding/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0410-split-array-largest-sum) |
@@ -400,5 +402,6 @@ LeetCode daily
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/athxrva03/DailyLeetcoding/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
