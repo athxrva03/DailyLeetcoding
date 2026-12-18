@@ -31,6 +31,7 @@ LeetCode daily
 | [0020-valid-parentheses](https://github.com/athxrva03/DailyLeetcoding/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/athxrva03/DailyLeetcoding/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/athxrva03/DailyLeetcoding/tree/master/0155-min-stack) |
 | [0636-exclusive-time-of-functions](https://github.com/athxrva03/DailyLeetcoding/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/athxrva03/DailyLeetcoding/tree/master/0739-daily-temperatures) |
@@ -348,6 +349,7 @@ LeetCode daily
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [1267-count-servers-that-communicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
@@ -417,8 +419,10 @@ LeetCode daily
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
