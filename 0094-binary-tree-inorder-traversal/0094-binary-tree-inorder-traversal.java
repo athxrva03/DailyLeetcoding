@@ -14,19 +14,19 @@
  * }
  */
 class Solution {
-    List<Integer> ls = new ArrayList<>();
     public List<Integer> inorderTraversal(TreeNode root) {
-        inorder(root);
+        List<Integer> ls = new ArrayList<>();
+        inorder(root , ls);
         return ls;
     }
 
-    public void inorder(TreeNode root){
+    public void inorder(TreeNode root , List<Integer> ls){
         if(root == null){
             return;
         }
 
-        inorder(root.left);
+        inorder(root.left , ls);
         ls.add(root.val);
-        inorder(root.right);        
+        inorder(root.right , ls);        
     }
 }
