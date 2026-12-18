@@ -25,8 +25,8 @@ class Solution {
             return;
         }
 
-        inorderTraversal(root.left);
+        inorder(root.left);
         ls.add(root.val);
-        inorderTraversal(root.right);        
+        inorder(root.right);        
     }
 }
