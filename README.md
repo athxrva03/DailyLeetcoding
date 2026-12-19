@@ -355,6 +355,7 @@ LeetCode daily
 | [0104-maximum-depth-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
@@ -364,6 +365,7 @@ LeetCode daily
 | [0102-binary-tree-level-order-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -436,6 +438,7 @@ LeetCode daily
 | [0104-maximum-depth-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -447,4 +450,5 @@ LeetCode daily
 | [0104-maximum-depth-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
