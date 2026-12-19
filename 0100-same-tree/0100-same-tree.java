@@ -20,38 +20,28 @@ class Solution {
 
         Queue<TreeNode> q1 = new LinkedList<>();
         q1.add(p);
-        Queue<TreeNode> q2 = new LinkedList<>();
-        q2.add(q);
-        while(!q1.isEmpty() && !q2.isEmpty()){
-            int size1 = q1.size();
-            int size2 = q2.size();
+        q1.add(q);
+        while(!q1.isEmpty()){
+            TreeNode node1 = q1.remove();
+            TreeNode node2 = q1.remove();
             
-            if(size1 != size2){
+            if(node1 == null && node2 == null){                    
+                continue;
+            }
+
+            if(node1 == null || node2 == null){
                 return false;
             }
-            
-            for(int i = 0 ; i < size1 ; i++){
-                TreeNode node1 = q1.remove();
-                TreeNode node2 = q2.remove();
-                
-                if(node1 == null && node2 == null){
-                    continue;
-                }
 
-                if(node1 == null || node2 == null){
-                    return false;
-                }
-
-                if(node1.val != node2.val){
-                    return false;
-                }
-                
-                q1.add(node1.left);
-                q1.add(node1.right);
-                q2.add(node2.left);
-                q2.add(node2.right);
-                
+            if(node1.val != node2.val){
+                return false;
             }
+                
+            q1.add(node1.left);
+            q1.add(node2.left);
+
+            q1.add(node1.right);
+            q1.add(node2.right);
         }
         return true;
     }
