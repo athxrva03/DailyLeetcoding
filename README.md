@@ -22,6 +22,7 @@ LeetCode daily
 | [0856-score-of-parentheses](https://github.com/athxrva03/DailyLeetcoding/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/athxrva03/DailyLeetcoding/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/athxrva03/DailyLeetcoding/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/athxrva03/DailyLeetcoding/tree/master/2409-count-days-spent-together) |
@@ -94,6 +95,7 @@ LeetCode daily
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/athxrva03/DailyLeetcoding/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1552-magnetic-force-between-two-balls](https://github.com/athxrva03/DailyLeetcoding/tree/master/1552-magnetic-force-between-two-balls) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/athxrva03/DailyLeetcoding/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -234,6 +236,7 @@ LeetCode daily
 | [0345-reverse-vowels-of-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0345-reverse-vowels-of-a-string) |
 | [0876-middle-of-the-linked-list](https://github.com/athxrva03/DailyLeetcoding/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Monotonic Stack
 |  |
 | ------- |
