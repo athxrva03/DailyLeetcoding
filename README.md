@@ -14,6 +14,7 @@ LeetCode daily
 | [0058-length-of-last-word](https://github.com/athxrva03/DailyLeetcoding/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/athxrva03/DailyLeetcoding/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/athxrva03/DailyLeetcoding/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/athxrva03/DailyLeetcoding/tree/master/0383-ransom-note) |
@@ -363,6 +364,7 @@ LeetCode daily
 | [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0543-diameter-of-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
@@ -452,6 +454,7 @@ LeetCode daily
 | [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -467,9 +470,14 @@ LeetCode daily
 | [0144-binary-tree-preorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/athxrva03/DailyLeetcoding/tree/master/0543-diameter-of-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/athxrva03/DailyLeetcoding/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
