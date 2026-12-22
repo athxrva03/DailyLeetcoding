@@ -27,6 +27,7 @@ LeetCode daily
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/athxrva03/DailyLeetcoding/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/athxrva03/DailyLeetcoding/tree/master/2409-count-days-spent-together) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -124,6 +125,7 @@ LeetCode daily
 | [0387-first-unique-character-in-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/athxrva03/DailyLeetcoding/tree/master/0424-longest-repeating-character-replacement) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -190,6 +192,7 @@ LeetCode daily
 | [1552-magnetic-force-between-two-balls](https://github.com/athxrva03/DailyLeetcoding/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
 |  |
 | ------- |
@@ -209,6 +212,7 @@ LeetCode daily
 | [0410-split-array-largest-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0410-split-array-largest-sum) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/athxrva03/DailyLeetcoding/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/athxrva03/DailyLeetcoding/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Enumeration
 |  |
@@ -275,6 +279,7 @@ LeetCode daily
 | [0383-ransom-note](https://github.com/athxrva03/DailyLeetcoding/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0387-first-unique-character-in-a-string) |
 | [1267-count-servers-that-communicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
