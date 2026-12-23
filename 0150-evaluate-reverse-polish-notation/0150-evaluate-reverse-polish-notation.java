@@ -3,29 +3,25 @@ class Solution {
         Stack<Integer> st = new Stack<>();
 
         for(int i = 0 ; i < tokens.length ; i++){
-            if(tokens[i].equals("+")){
-                Integer num1 = st.pop();
-                Integer num2 = st.pop();
-                st.push(num1 + num2);
-            }else if (tokens[i].equals("-")){
-                Integer num1 = st.pop();
-                Integer num2 = st.pop();
-                st.push(num2 - num1);
-            }else if(tokens[i].equals("*")){
-                Integer num1 = st.pop();
-                Integer num2 = st.pop();
-                st.push(num1 * num2);
-            }else if(tokens[i].equals("/")){
-                Integer num1 = st.pop();
-                Integer num2 = st.pop();
-                st.push(num2 / num1);
+            if(tokens[i].equals("+") || tokens[i].equals("-") || tokens[i].equals("*") || tokens[i].equals("/")){
+                int n2 = st.pop();
+                int n1 = st.pop();
+                char ch = tokens[i].charAt(0);
+                st.push(operation(n1,n2,ch));
             }else{
-                Integer num = Integer.valueOf(tokens[i]);
-                st.push(num);
+                st.push(Integer.parseInt(tokens[i]));
             }
         }
         return st.pop();
     }
 
-
+    public int operation(int a , int b , char op){
+        switch(op){
+            case '+' : return a + b;
+            case '-' : return a - b;
+            case '*' : return a * b;
+            case '/' : return a / b;
+            default : return 0;
+        }
+    }
 }
