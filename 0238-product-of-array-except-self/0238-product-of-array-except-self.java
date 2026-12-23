@@ -1,26 +1,23 @@
-class Solution 
-{
-    public int[] productExceptSelf(int[] nums) 
-    {
-        int n  = nums.length;
-        int[] lPro = new int[n];
-        int[] rPro = new int[n];
+class Solution {
+    public int[] productExceptSelf(int[] nums) {
+        int n = nums.length;
+        int[] prefix = new int[n];
+        int[] suffix = new int[n];
 
-        lPro[0] = 1;
+        prefix[0] = 1;
+        suffix[n-1] = 1;
         for(int i = 1 ; i < n ; i++){
-            lPro[i] = lPro[i-1] * nums[i-1];
+            prefix[i] = prefix[i-1] * nums[i - 1];
         }
 
-        rPro[n-1] = 1;
-        for(int i = n -2 ; i >= 0 ; i--){
-            rPro[i] = rPro[i+1] * nums[i+1];
+        for(int i = n-2 ; i >= 0 ; i--){
+            suffix[i] = suffix[i+1] * nums[i+1];
         }
 
-        int[] res = new int[n];
         for(int i = 0 ; i < n ; i++){
-            res[i] = lPro[i] * rPro[i];
+            nums[i] = prefix[i] * suffix[i];
         }
 
-        return res;
+        return nums;
     }
 }
