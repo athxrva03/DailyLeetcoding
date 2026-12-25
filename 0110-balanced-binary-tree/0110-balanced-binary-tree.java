@@ -18,7 +18,7 @@ class Solution {
         if(root == null){
             return true;
         }
-
+        
         return height(root) == -1 ? false : true;
     }
 
@@ -40,7 +40,6 @@ class Solution {
         if(Math.abs(left - right) > 1){
             return -1;
         }
-
         return 1 + Math.max(left , right);
     }
 }
