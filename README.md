@@ -38,6 +38,7 @@ LeetCode daily
 | [0145-binary-tree-postorder-traversal](https://github.com/athxrva03/DailyLeetcoding/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/athxrva03/DailyLeetcoding/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/athxrva03/DailyLeetcoding/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0496-next-greater-element-i) |
 | [0636-exclusive-time-of-functions](https://github.com/athxrva03/DailyLeetcoding/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/athxrva03/DailyLeetcoding/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/athxrva03/DailyLeetcoding/tree/master/0856-score-of-parentheses) |
@@ -88,6 +89,7 @@ LeetCode daily
 | [0268-missing-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/athxrva03/DailyLeetcoding/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0410-split-array-largest-sum) |
+| [0496-next-greater-element-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0496-next-greater-element-i) |
 | [0636-exclusive-time-of-functions](https://github.com/athxrva03/DailyLeetcoding/tree/master/0636-exclusive-time-of-functions) |
 | [0643-maximum-average-subarray-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/athxrva03/DailyLeetcoding/tree/master/0704-binary-search) |
@@ -130,6 +132,7 @@ LeetCode daily
 | [0383-ransom-note](https://github.com/athxrva03/DailyLeetcoding/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/athxrva03/DailyLeetcoding/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0496-next-greater-element-i) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
@@ -257,6 +260,7 @@ LeetCode daily
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/athxrva03/DailyLeetcoding/tree/master/0084-largest-rectangle-in-histogram) |
+| [0496-next-greater-element-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/athxrva03/DailyLeetcoding/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/athxrva03/DailyLeetcoding/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Brainteaser
