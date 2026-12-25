@@ -19,18 +19,19 @@ class Solution {
             return true;
         }
 
-        return height(root) != -1 ? true : false;
+        return height(root) == -1 ? false : true;
     }
 
     public int height(TreeNode root){
         if(root == null){
             return 0;
         }
-        
+
         int left = height(root.left);
         if(left == -1){
             return -1;
         }
+
         int right = height(root.right);
         if(right == -1){
             return -1;
@@ -40,6 +41,6 @@ class Solution {
             return -1;
         }
 
-        return 1 + Math.max( left , right);
+        return 1 + Math.max(left , right);
     }
 }
