@@ -1,17 +1,21 @@
 class Solution {
     public boolean canConstruct(String ransomNote, String magazine) {
-       int[] freq = new int[26];
+        int[] freq = new int[26];
+
+        for(char ch : ransomNote.toCharArray()){
+            freq[ch - 'a']--;
+        }
+
         for(char ch : magazine.toCharArray()){
             freq[ch - 'a']++;
         }
 
-        for(char ch : ransomNote.toCharArray()){
-            if(freq[ch -'a'] - 1 == -1){
+        for(int i : freq){
+            if(i < 0){
                 return false;
             }
-            freq[ch - 'a']--;
-       }
+        }
 
-       return true;
+        return true;
     }
 }
