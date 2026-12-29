@@ -104,6 +104,7 @@ LeetCode daily
 | [0977-squares-of-a-sorted-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/athxrva03/DailyLeetcoding/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1267-count-servers-that-communicate](https://github.com/athxrva03/DailyLeetcoding/tree/master/1267-count-servers-that-communicate) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/athxrva03/DailyLeetcoding/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/athxrva03/DailyLeetcoding/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -210,6 +211,7 @@ LeetCode daily
 | [0347-top-k-frequent-elements](https://github.com/athxrva03/DailyLeetcoding/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0977-squares-of-a-sorted-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/athxrva03/DailyLeetcoding/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -435,6 +437,7 @@ LeetCode daily
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/athxrva03/DailyLeetcoding/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0912-sort-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Queue
 |  |
