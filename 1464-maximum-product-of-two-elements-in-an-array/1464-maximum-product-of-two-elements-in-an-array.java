@@ -1,6 +1,17 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        Arrays.sort(nums);
-        return (nums[nums.length - 1] - 1) * (nums[nums.length - 2] -1);
+        int first = Integer.MIN_VALUE;
+        int second = Integer.MIN_VALUE;
+
+        for(int n : nums){
+            if(n > first){
+                second = first;
+                first = n;
+            }else if(n > second){
+                second = n;
+            }
+        }
+        
+        return (first-1) * (second-1);
     }
 }
