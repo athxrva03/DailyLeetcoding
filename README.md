@@ -90,6 +90,7 @@ LeetCode daily
 | [0238-product-of-array-except-self](https://github.com/athxrva03/DailyLeetcoding/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/athxrva03/DailyLeetcoding/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/athxrva03/DailyLeetcoding/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/athxrva03/DailyLeetcoding/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0496-next-greater-element-i) |
@@ -342,6 +343,7 @@ LeetCode daily
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/athxrva03/DailyLeetcoding/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/athxrva03/DailyLeetcoding/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/athxrva03/DailyLeetcoding/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1480-running-sum-of-1d-array) |
@@ -443,6 +445,7 @@ LeetCode daily
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/athxrva03/DailyLeetcoding/tree/master/0155-min-stack) |
+| [0303-range-sum-query-immutable](https://github.com/athxrva03/DailyLeetcoding/tree/master/0303-range-sum-query-immutable) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
