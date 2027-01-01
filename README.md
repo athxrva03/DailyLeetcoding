@@ -182,6 +182,7 @@ LeetCode daily
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/athxrva03/DailyLeetcoding/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/athxrva03/DailyLeetcoding/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/athxrva03/DailyLeetcoding/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/athxrva03/DailyLeetcoding/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/athxrva03/DailyLeetcoding/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/athxrva03/DailyLeetcoding/tree/master/0875-koko-eating-bananas) |
@@ -524,4 +525,8 @@ LeetCode daily
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/athxrva03/DailyLeetcoding/tree/master/0347-top-k-frequent-elements) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/athxrva03/DailyLeetcoding/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
