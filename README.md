@@ -116,6 +116,7 @@ LeetCode daily
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2367-number-of-arithmetic-triplets](https://github.com/athxrva03/DailyLeetcoding/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/athxrva03/DailyLeetcoding/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/athxrva03/DailyLeetcoding/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/athxrva03/DailyLeetcoding/tree/master/3364-minimum-positive-sum-subarray) |
@@ -144,6 +145,7 @@ LeetCode daily
 | [0496-next-greater-element-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0496-next-greater-element-i) |
 | [1796-second-largest-digit-in-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/1796-second-largest-digit-in-a-string) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2367-number-of-arithmetic-triplets](https://github.com/athxrva03/DailyLeetcoding/tree/master/2367-number-of-arithmetic-triplets) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -243,6 +245,7 @@ LeetCode daily
 ## Enumeration
 |  |
 | ------- |
+| [2367-number-of-arithmetic-triplets](https://github.com/athxrva03/DailyLeetcoding/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/athxrva03/DailyLeetcoding/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Two Pointers
 |  |
@@ -270,6 +273,7 @@ LeetCode daily
 | [0876-middle-of-the-linked-list](https://github.com/athxrva03/DailyLeetcoding/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2367-number-of-arithmetic-triplets](https://github.com/athxrva03/DailyLeetcoding/tree/master/2367-number-of-arithmetic-triplets) |
 ## Monotonic Stack
 |  |
 | ------- |
