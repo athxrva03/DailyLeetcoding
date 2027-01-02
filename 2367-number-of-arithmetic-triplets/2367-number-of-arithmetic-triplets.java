@@ -1,14 +1,15 @@
 class Solution {
     public int arithmeticTriplets(int[] nums, int diff) {
-        int count = 0;
+        HashSet<Integer> set = new HashSet<>();
 
-        for(int i = 0 ; i < nums.length ; i++){
-            for(int j = 1 ; j <  nums.length ; j++){
-                for(int k = 2 ; k < nums.length ; k++){
-                    if(nums[k] - nums[j] == diff && nums[j] - nums[i] == diff){
-                        count++;
-                    }
-                }
+        for(int i : nums){
+            set.add(i);
+        }
+
+        int count = 0;
+        for(int i : nums){
+            if(set.contains(i - diff) && set.contains(i + diff)){
+                count++;
             }
         }
 
