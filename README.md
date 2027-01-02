@@ -23,6 +23,7 @@ LeetCode daily
 | [0424-longest-repeating-character-replacement](https://github.com/athxrva03/DailyLeetcoding/tree/master/0424-longest-repeating-character-replacement) |
 | [0856-score-of-parentheses](https://github.com/athxrva03/DailyLeetcoding/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/athxrva03/DailyLeetcoding/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1796-second-largest-digit-in-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/athxrva03/DailyLeetcoding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/athxrva03/DailyLeetcoding/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -141,6 +142,7 @@ LeetCode daily
 | [0387-first-unique-character-in-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/athxrva03/DailyLeetcoding/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/athxrva03/DailyLeetcoding/tree/master/0496-next-greater-element-i) |
+| [1796-second-largest-digit-in-a-string](https://github.com/athxrva03/DailyLeetcoding/tree/master/1796-second-largest-digit-in-a-string) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/athxrva03/DailyLeetcoding/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/athxrva03/DailyLeetcoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
